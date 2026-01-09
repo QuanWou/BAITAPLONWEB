@@ -1,0 +1,15 @@
+/vendor/
+node_modules/
+.env
+.env.*
+
+# config nhạy cảm (db/mail)
+config/db.php
+config/mailer.php
+
+# logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

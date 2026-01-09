@@ -1,0 +1,204 @@
+/* ============================================
+   DARK MODE VARIABLES & STYLES
+   ============================================ */
+
+/* Light Mode (Default) */
+:root {
+  --color-primary: #6c5ce7;
+  --color-primary-dark: #5546c8;
+  --color-secondary: #00b894;
+  --color-warning: #fdcb6e;
+  --color-danger: #d63031;
+  --color-info: #74b9ff;
+
+  --color-bg: #f8f9fd;
+  --color-surface: #ffffff;
+  --color-border: #e8ecf4;
+
+  --color-text-primary: #2d3748;
+  --color-text-secondary: #718096;
+  --color-text-light: #a0aec0;
+
+  --sidebar-width: 260px;
+  --topbar-height: 70px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.08);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+}
+
+/* Dark Mode */
+[data-theme="dark"] {
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-border: #334155;
+
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #cbd5e1;
+  --color-text-light: #94a3b8;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Smooth transition cho theme change */
+body,
+.sidebar,
+.main,
+.topbar,
+.card,
+.nav-item,
+.input,
+select,
+.btn-ghost,
+.sidebar-footer,
+.task-item,
+.stat-item,
+.control-btn,
+.input-search {
+  transition: background-color 0.3s ease, color 0.3s ease,
+    border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Dark mode specific overrides */
+[data-theme="dark"] body {
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+}
+
+[data-theme="dark"] .sidebar,
+[data-theme="dark"] .topbar,
+[data-theme="dark"] .card {
+  background: var(--color-surface);
+}
+
+[data-theme="dark"] .nav-item:hover {
+  background: rgba(108, 92, 231, 0.1);
+}
+
+[data-theme="dark"] .nav-item.active {
+  background: linear-gradient(
+    135deg,
+    var(--color-primary) 0%,
+    var(--color-primary-dark) 100%
+  );
+}
+
+[data-theme="dark"] .input,
+[data-theme="dark"] select {
+  background: var(--color-bg);
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+[data-theme="dark"] .input:focus,
+[data-theme="dark"] select:focus {
+  background: var(--color-surface);
+  border-color: var(--color-primary);
+}
+
+[data-theme="dark"] .btn-ghost {
+  background: transparent;
+  border-color: var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+[data-theme="dark"] .btn-ghost:hover {
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+}
+
+[data-theme="dark"] .task-item,
+[data-theme="dark"] .stat-item {
+  background: var(--color-bg);
+}
+
+[data-theme="dark"] .task-item:hover,
+[data-theme="dark"] .stat-item:hover {
+  background: #1a2332;
+}
+
+[data-theme="dark"] tbody tr:hover {
+  background: var(--color-bg);
+}
+
+[data-theme="dark"] .input-search {
+  background: var(--color-bg);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .input-search:focus-within {
+  background: var(--color-surface);
+}
+
+[data-theme="dark"] .user-pill {
+  background: var(--color-bg);
+}
+
+[data-theme="dark"] .user-pill:hover {
+  background: var(--color-border);
+}
+
+[data-theme="dark"] .btn-chip {
+  color: var(--color-text-secondary);
+}
+
+[data-theme="dark"] .btn-chip:hover {
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+[data-theme="dark"] .btn-chip.active {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+
+[data-theme="dark"] .control-btn {
+  background: var(--color-bg);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .control-btn:hover {
+  background: var(--color-surface);
+  border-color: var(--color-primary);
+}
+
+[data-theme="dark"] thead {
+  background: var(--color-bg);
+}
+
+[data-theme="dark"] .sidebar-footer--system {
+  background: var(--color-bg);
+}
+
+[data-theme="dark"] .sidebar-footer--controls {
+  background: var(--color-bg);
+}
+
+/* Theme toggle icon animation */
+.theme-toggle-icon {
+  transition: transform 0.3s ease;
+}
+
+.theme-toggle-icon.rotating {
+  transform: rotate(360deg);
+}
+
+/* Alert messages in dark mode */
+[data-theme="dark"] .alert.success {
+  background: rgba(0, 184, 148, 0.15);
+  border-color: rgba(0, 184, 148, 0.3);
+  color: #6ee7b7;
+}
+
+[data-theme="dark"] .alert.error {
+  background: rgba(214, 48, 49, 0.15);
+  border-color: rgba(214, 48, 49, 0.3);
+  color: #fca5a5;
+}

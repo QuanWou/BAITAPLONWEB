@@ -1,0 +1,140 @@
+/* ============================================
+   RESET & BASE
+============================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif; /* Font phổ thông */
+  line-height: 1.5;
+  color: #333;
+  padding: 20px;
+  background-color: #fff; /* Nền trắng đơn giản */
+}
+
+/* ============================================
+   CONTAINER
+============================================ */
+.container {
+  max-width: 600px; 
+  margin: 0 auto; 
+}
+
+/* ============================================
+   HEADING
+============================================ */
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee; /* Đường gạch chân nhẹ */
+  padding-bottom: 10px;
+}
+
+/* ============================================
+   MESSAGES (Thông báo lỗi/thành công)
+============================================ */
+p[style*="color:red"],
+.alert-error {
+  color: #d32f2f !important;
+  background-color: #ffebee;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  border: 1px solid #ffcdd2;
+}
+
+p[style*="color:green"],
+.alert-success {
+  color: #1b5e20 !important;
+  background-color: #e8f5e9;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  border: 1px solid #c8e6c9;
+}
+
+/* ============================================
+   FORM LAYOUT (Dạng dọc - Đơn giản nhất)
+============================================ */
+/* Mỗi cặp Label + Input nên được bao bởi thẻ div hoặc class form-group nếu có */
+.form-grid > div,
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block; /* Xuống dòng */
+  font-weight: bold;
+  margin-bottom: 5px; /* Khoảng cách với input bên dưới */
+  font-size: 14px;
+}
+
+/* Dấu sao đỏ cho trường bắt buộc */
+label:has(+ input[required])::after,
+label:has(+ select[required])::after {
+  content: " *";
+  color: red;
+}
+
+/* ============================================
+   INPUTS
+============================================ */
+.input,
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc; /* Viền xám nhạt */
+  border-radius: 4px; /* Bo góc nhẹ */
+  outline: none;
+}
+
+.input:focus {
+  border-color: #007bff; /* Đổi màu viền khi click vào */
+}
+
+/* ============================================
+   BUTTONS
+============================================ */
+.form-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary {
+  background-color: #007bff; /* Màu xanh dương */
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.btn-ghost {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.btn-ghost:hover {
+  background-color: #e0e0e0;
+}
